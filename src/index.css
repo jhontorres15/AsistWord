@@ -1,0 +1,268 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Official IESTPFFAA A4 Document Preview Styling */
+.tap-a4-sheet {
+  width: 210mm;
+  min-height: 297mm;
+  padding: 25.4mm;
+  background: #ffffff;
+  color: #000000;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12pt;
+  line-height: 1.5;
+  box-sizing: border-box;
+  position: relative;
+}
+
+:where(.tap-a4-sheet) p {
+  margin: 0;
+}
+
+.tap-body-paragraph {
+  text-align: justify;
+  text-indent: 1.27cm;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.tap-noindent-paragraph {
+  text-align: justify;
+  text-indent: 0;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.tap-left-noindent {
+  text-align: left;
+  text-indent: 0;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.tap-long-quote {
+  text-align: justify;
+  margin: 0;
+  padding-left: 1.27cm;
+  text-indent: 0;
+  line-height: 1.5;
+}
+
+.tap-reference-item {
+  text-align: justify;
+  padding-left: 1.27cm;
+  text-indent: -1.27cm;
+  margin: 0 0 14pt 0;
+  line-height: 1.5;
+}
+
+/* Word-like Direct Editable A4 Sheet */
+.tap-word-sheet {
+  width: 210mm;
+  max-width: 100%;
+  padding: 25.4mm;
+  background: #ffffff;
+  color: #000000;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12pt;
+  line-height: 1.5;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.tap-editable-prose {
+  outline: none;
+  min-height: 1.6em;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12pt;
+  line-height: 1.5;
+  color: #000000;
+  cursor: text;
+  word-break: break-word;
+  position: relative;
+}
+
+.tap-editable-prose[data-empty='true']:hover::before,
+.tap-editable-prose[data-empty='true']:focus::before,
+.tap-editable-prose[data-empty='true'][data-active='true']::before {
+  content: attr(data-placeholder);
+  position: absolute;
+  left: 1.27cm;
+  top: 0;
+  color: #94a3b8;
+  font-style: italic;
+  font-size: 11pt;
+  pointer-events: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: calc(100% - 1.27cm);
+}
+
+.tap-editable-prose > p,
+.tap-editable-prose > div {
+  text-align: justify;
+  text-indent: 1.27cm;
+  margin: 0;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12pt;
+}
+
+.tap-editable-prose.tap-first-noindent > p:first-child,
+.tap-editable-prose.tap-first-noindent > div:first-child {
+  text-indent: 0;
+  text-align: left;
+}
+
+.tap-editable-prose p[data-block='h3'] {
+  text-align: left;
+  text-indent: 0;
+  font-weight: 700;
+  font-style: italic;
+  margin-top: 8pt;
+  margin-bottom: 4pt;
+}
+
+.tap-editable-prose p[data-block='long_quote'] {
+  text-align: justify;
+  text-indent: 0;
+  padding-left: 1.27cm;
+}
+
+.tap-editable-prose p[data-block='spacer'] {
+  text-indent: 0;
+  min-height: 18pt;
+  margin: 0;
+}
+
+.tap-editable-prose.tap-item-gap > p:not(:last-child),
+.tap-editable-prose.tap-item-gap > ol > li:not(:last-child),
+.tap-editable-prose.tap-item-gap > ul > li:not(:last-child) {
+  margin-bottom: 12pt;
+}
+
+.tap-editable-prose ul {
+  list-style-type: disc;
+  margin: 0;
+  padding-left: 1.9cm;
+}
+
+.tap-editable-prose ol {
+  list-style-type: decimal;
+  margin: 0;
+  padding-left: 1.9cm;
+}
+
+.tap-editable-prose li {
+  text-align: justify;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.tap-editable-prose:focus {
+  background-color: rgba(82, 125, 163, 0.03);
+  border-radius: 2px;
+}
+
+/* APA 7 Table Styling: horizontal borders only, no vertical borders */
+.tap-apa-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11pt;
+  line-height: 1.35;
+}
+
+.tap-apa-table thead tr {
+  border-top: 1.25pt solid #000000;
+  border-bottom: 1pt solid #000000;
+}
+
+.tap-apa-table th {
+  text-align: left;
+  font-weight: 700;
+  padding: 4pt 6pt;
+  border-left: none;
+  border-right: none;
+}
+
+.tap-apa-table td {
+  padding: 4pt 6pt;
+  border: none;
+  vertical-align: top;
+}
+
+.tap-apa-table tbody tr:last-child {
+  border-bottom: 1.25pt solid #000000;
+}
+
+/* Print stylesheet for exact A4 PDF output */
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-container {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+  }
+
+  .tap-a4-sheet {
+    width: 210mm !important;
+    min-height: 297mm !important;
+    height: 297mm !important;
+    padding: 25.4mm !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    overflow: hidden !important;
+  }
+
+  .tap-a4-sheet:last-child {
+    page-break-after: auto !important;
+    break-after: auto !important;
+  }
+}
