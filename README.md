@@ -1,6 +1,6 @@
 <div align="center">
   <img src="public/pwa-512x512.png" alt="AsistWord IESTPFFAA Logo" width="110" />
-  <h1>AsistWord — Redactor y Formateador Oficial PTAP y TAP (IESTPFFAA 2026)</h1>
+  <h1>AsistWord — Redactor y Formateador de PTAP y TAP (IESTPFFAA 2026)</h1>
   <p>
     <strong>Aplicación Web Progresiva (PWA) 100% Offline</strong> diseñada para automatizar la redacción,
     maquetación normativa (APA 7.ª edición + Guía Oficial IESTPFFAA Rímac 2026) y exportación limpia a
@@ -16,7 +16,7 @@
 </div>
 
 ---
-
+https://jhontorres15.github.io/AsistWord/
 ## ¿Qué es este software?
 
 **AsistWord** es un procesador académico especializado e instalable (funciona en navegador y como aplicación de escritorio/móvil sin conexión a internet) creado para estudiantes del **Instituto de Educación Superior Tecnológico Público de las Fuerzas Armadas (IESTPFFAA — Sede Rímac)**.
